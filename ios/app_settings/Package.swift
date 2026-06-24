@@ -20,7 +20,8 @@ let package = Package(
             name: "app_settings",
             dependencies: [],
             resources: [
-                .process("../../Resources/PrivacyInfo.xcprivacy"),
+                // .process("../../Resources/PrivacyInfo.xcprivacy"),
+                .process("PrivacyInfo.xcprivacy"),
             ]
         ),
     ]
