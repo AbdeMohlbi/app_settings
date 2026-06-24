@@ -9,7 +9,7 @@ let package = Package(
         .macOS("10.14")
     ],
     products: [
-        .library(name: "app-settings", targets: ["app_settings"])
+        .library(name: "app_settings", targets: ["app_settings"])
     ],
     dependencies: [],
     targets: [

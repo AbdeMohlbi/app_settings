@@ -11,7 +11,7 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "app-settings",
+            name: "app_settings",
             targets: ["app_settings"]),
     ],
     dependencies: [],
